@@ -1,0 +1,9 @@
+<h1>Web Socket Client</h1>
+<script>
+    let ws = new WebSocket('ws://localhost:8000');
+
+    ws.onopen = (e) => {
+        console.log(e);
+        ws.send('helo serv');
+    };
+</script>
